@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441198435133",
+    "project_id": "pseblibararymanagment",
+    "storage_bucket": "pseblibararymanagment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441198435133:android:0b86d166202c8e5c6e4354",
+        "android_client_info": {
+          "package_name": "com.example.pseb_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4GGJGVt_hhP_YGMPRjx8pitWYTgwCvLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
