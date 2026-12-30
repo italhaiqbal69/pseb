@@ -58,9 +58,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.purple),
       ),
-
-      //I have changed the home screen from MyHomePage to Homescreen
-      home: Homescreen(),
+      home: Readallbook(),
     );
   }
 }
